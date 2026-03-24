@@ -1,5 +1,8 @@
 # svg-surgeon
 
+[![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-blue?logo=anthropic&logoColor=white)](https://claude.ai/code)
+
+
 **CLI to clean, optimize, and auto-animate SVGs.**
 
 Remove editor bloat, round coordinates, add CSS animations -- all from the command line. No dependencies beyond Python.
